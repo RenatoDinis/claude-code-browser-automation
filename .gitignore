@@ -1,0 +1,6 @@
+node_modules/
+.mcp.json
+.claude/
+outputs/digest-*.md
+*.log
+.DS_Store
